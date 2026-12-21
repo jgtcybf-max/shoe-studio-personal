@@ -1,0 +1,9 @@
+# Only the public shell is tracked.
+*
+!.gitignore
+!README.md
+!main.py
+!ui.css
+!ui.html
+!ui.js
+!requirements.txt

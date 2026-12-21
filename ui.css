@@ -1,0 +1,56 @@
+:root {
+  --blue: #0563cf;
+  --focus: #065bc0;
+  --dark: #1d2128;
+  --ink: #272b32;
+  --weak: #596574;
+  --line: #e4e7ec;
+  --bg: #f5f6f8;
+  --pale: #edf4ff;
+  --s: 0 2px 5px #20304b06, 0 1px 1px #20304b04;
+  --mono: 'SF Mono', 'Cascadia Mono', Consolas, monospace;
+}
+* {
+  box-sizing: border-box;
+}
+body,
+button,
+input,
+select,
+textarea {
+  font:
+    13px/1.54 -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    'Microsoft YaHei UI',
+    sans-serif;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+body {
+  margin: 0;
+  background: var(--bg);
+}
+#app {display:grid; grid-template-columns:210px 1fr; height:100vh}
+aside, header {background:white; border-right:1px solid var(--line)}
+aside, main {overflow:auto}
+aside {padding:20px 14px}
+.brand, header {display:flex; align-items:center; gap:12px}
+.brand {font-size:18px; font-weight:650; padding:0 8px}
+.logo {background:var(--blue); border-radius:12px; padding:5px; width:38px; height:38px}
+small, p, header {color:var(--weak)}
+small {display:block; font-size:13px; font-weight:400}
+nav small {margin:18px 12px 5px}
+button {border:0; background:transparent; text-align:left; border-radius:9px; padding:8px 12px; cursor:pointer; font-size:14px}
+nav button {display:block; width:100%}
+button:disabled {opacity:.5; cursor:default}
+button:hover:not(:disabled), [aria-current], header button, article button {background:var(--pale); color:var(--blue)}
+[aria-current] {font-weight:600}
+header {position:sticky; top:0; padding:12px 28px; border-bottom:1px solid var(--line)}
+section {padding:32px; max-width:1160px; margin:auto}
+h1 {margin:0; font-size:28px}
+p {margin:5px 0 24px; font-size:14px}
+.grid {display:grid; grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr)); gap:14px}
+.grid button, article {background:white; padding:22px; border:1px solid var(--line); border-radius:15px; box-shadow:var(--s); font-size:16px}
+.grid small {margin-top:8px}
+@media(max-width:800px){#app {grid-template-columns:168px 1fr} aside {padding:14px 8px} .brand {font-size:15px} section {padding:18px}}
